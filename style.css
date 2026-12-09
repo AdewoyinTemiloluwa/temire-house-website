@@ -337,7 +337,7 @@ section[id] {
 
 .menu-categories {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: minmax(220px, 1fr) minmax(0, 2.6fr) auto;
     gap: 22px;
     padding: 90px 8%;
     background: var(--soft-background);
