@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Basket | TEMÍRE HOUSE</title>
+
+    <meta name="description" content="Review your selected TEMÍRE HOUSE meals and refreshments before checkout.">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>Good food. Better living. Welcome to TEMÍRE HOUSE.</p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="logo">
+            <a href="index.html">
+                <span class="logo-name">TEMÍRE HOUSE</span>
+                <span class="logo-descriptor">NOURISHMENT & LIVING</span>
+            </a>
+        </div>
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <nav class="main-nav" id="main-navigation">
+
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="basket.html">Basket</a>
+            <a href="subscriptions.html">Subscriptions</a>
+            <a href="story.html">Our Story</a>
+            <a href="account.html">My Account</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- BASKET PAGE INTRODUCTION -->
+    <section class="introduction">
+
+        <p class="eyebrow">YOUR SELECTION</p>
+
+        <h1>Your Shopping Basket</h1>
+
+        <p>
+            Everything you've chosen, gathered in one place.
+            Review your selections before proceeding.
+        </p>
+
+    </section>
+
+
+    <!-- SHOPPING BASKET -->
+    <section class="basket-section">
+
+        <div id="basket-items">
+
+            <p class="empty-basket">
+                Your basket is currently empty.
+            </p>
+
+        </div>
+
+
+        <!-- BASKET SUMMARY -->
+        <div class="basket-summary">
+
+            <div class="basket-total">
+
+                <span>Subtotal</span>
+
+                <strong id="basket-total">₦0</strong>
+
+            </div>
+
+            <button
+                type="button"
+                id="checkout-button"
+                class="checkout-button"
+                disabled>
+
+                Proceed to Checkout
+
+            </button>
+
+        </div>
+
+
+        <!-- CHECKOUT DETAILS -->
+        <section id="checkout-section" class="checkout-section" hidden>
+
+            <div class="checkout-heading">
+
+                <p class="eyebrow">ALMOST THERE</p>
+
+                <h2>Complete Your Order</h2>
+
+                <p>
+                    Select where you'd like your order delivered
+                    and provide any additional instructions.
+                </p>
+
+            </div>
+
+
+            <!-- DELIVERY ADDRESS -->
+            <div class="checkout-card">
+
+                <h3>Delivery Address</h3>
+
+                <div class="form-group">
+
+                    <label for="savedDeliveryAddress">
+                        Choose a Saved Address
+                    </label>
+
+                    <select id="savedDeliveryAddress" required>
+
+                        <option value="">
+                            Loading your saved addresses...
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div id="selectedDeliveryAddress" hidden>
+
+                    <h4>Delivery Details</h4>
+
+                    <div id="deliveryAddressPreview"></div>
+
+                </div>
+
+                <p id="deliveryAddressMessage" role="status"></p>
+
+                <p class="checkout-account-link">
+                    Need to add or update an address?
+                    <a href="dashboard.html">Manage your addresses</a>
+                </p>
+
+            </div>
+
+
+            <!-- DELIVERY INSTRUCTIONS -->
+            <div class="checkout-card">
+
+                <h3>Additional Instructions</h3>
+
+                <div class="form-group">
+
+                    <label for="deliveryInstructions">
+                        Delivery Notes (Optional)
+                    </label>
+
+                    <textarea
+                        id="deliveryInstructions"
+                        rows="4"
+                        placeholder="Add landmarks, directions or special delivery instructions">
+                    </textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- ORDER REVIEW -->
+            <div class="checkout-card">
+
+                <h3>Order Summary</h3>
+
+                <div id="checkout-order-items"></div>
+
+                <div class="checkout-total">
+
+                    <span>Subtotal</span>
+
+                    <strong id="checkout-subtotal">₦0</strong>
+
+                </div>
+
+                <p class="delivery-fee-note">
+                    Delivery charges, where applicable, will be confirmed before payment.
+                </p>
+
+            </div>
+
+
+            <!-- CHECKOUT ACTIONS -->
+            <div class="checkout-actions">
+
+                <button
+                    type="button"
+                    id="back-to-basket"
+                    class="button-secondary">
+
+                    Back to Basket
+
+                </button>
+
+                <button
+                    type="button"
+                    id="place-order-button"
+                    class="checkout-button">
+
+                    Continue to Order Confirmation
+
+                </button>
+
+            </div>
+
+            <p id="checkout-message" role="status"></p>
+
+        </section>
+
+
+        <!-- CONTINUE SHOPPING -->
+        <div class="home-section-link">
+
+            <a href="menu.html" class="button-secondary">
+                Continue Shopping
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html">
+                    <h2>TEMÍRE HOUSE</h2>
+                    <p>NOURISHMENT & LIVING</p>
+                </a>
+
+                <span>A life nourished well.</span>
+
+            </div>
+
+
+            <!-- EXPLORE LINKS -->
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="menu.html">Our Menu</a>
+
+                <a href="subscriptions.html">Subscriptions</a>
+
+                <a href="story.html">Our Story</a>
+
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <!-- ORDER LINKS -->
+            <div class="footer-links">
+
+                <h3>Your Orders</h3>
+
+                <a href="basket.html">Shopping Basket</a>
+
+                <a href="account.html">My Account</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 TEMÍRE HOUSE. All rights reserved.</p>
+
+            <p>Good food. Better living.</p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+   <script type="module">
+
+    import { createClient } from
+        "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+    const SUPABASE_URL = "https://fcfhigdazaoyopnaoytj.supabase.co";
+
+    const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_za71lpC5IaSSvWu1T1mYZg_shJq6hxW";
+
+    const PAYSTACK_PUBLIC_KEY = "pk_test_4f11aeadb7d37d0dd8b045186b7eb71e031e8345";
+
+    window.PAYSTACK_PUBLIC_KEY = PAYSTACK_PUBLIC_KEY;
+
+    window.supabaseClient = createClient(
+        SUPABASE_URL,
+        SUPABASE_PUBLISHABLE_KEY
+    );
+
+    const script = document.createElement("script");
+
+    script.src = "script.js";
+
+    document.body.appendChild(script);
+
+</script>
+
+</body>
+</html>
+

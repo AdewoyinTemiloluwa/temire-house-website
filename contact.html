@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | TEMÍRE HOUSE</title>
+
+    <meta name="description" content="Get in touch with TEMÍRE HOUSE for meal orders, subscriptions and enquiries.">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        <p>Good food. Better living. Welcome to TEMÍRE HOUSE.</p>
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="logo">
+            <a href="index.html">
+                <span class="logo-name">TEMÍRE HOUSE</span>
+                <span class="logo-descriptor">NOURISHMENT & LIVING</span>
+            </a>
+        </div>
+
+       <button
+    class="menu-toggle"
+    id="menu-toggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="main-navigation">
+
+    <span></span>
+    <span></span>
+    <span></span>
+
+</button>
+
+<nav class="main-nav" id="main-navigation">
+
+    <a href="index.html">Home</a>
+    <a href="menu.html">Our Menu</a>
+    <a href="basket.html">Basket</a>
+    <a href="subscriptions.html">Subscriptions</a>
+    <a href="story.html">Our Story</a>
+    <a href="account.html">My Account</a>
+    <a href="contact.html">Contact</a>
+
+</nav>
+
+    </header>
+
+
+    <!-- CONTACT INTRODUCTION -->
+
+    <section class="introduction">
+
+        <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+        <h1>Let's Talk</h1>
+
+        <p>
+            Have a question about our menu, meal subscriptions
+            or an upcoming order? Send us a message.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT FORM -->
+
+    <section class="contact-section">
+
+        <div class="contact-container">
+
+            <div class="contact-content">
+
+                <p class="eyebrow">GET IN TOUCH</p>
+
+                <h2>How Can We Help?</h2>
+
+                <p>
+                    Whether you're exploring our menu, interested
+                    in a meal plan or simply have a question,
+                    we're happy to hear from you.
+                </p>
+
+                <p>
+                    We currently serve customers in Lagos,
+                    with plans to expand our delivery coverage.
+                </p>
+
+            </div>
+
+
+            <form
+                class="contact-form"
+                action="https://formspree.io/f/mjywzeye"
+                method="POST">
+
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New TEMÍRE HOUSE Enquiry">
+
+
+                <label for="customerName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    name="customerName"
+                    placeholder="Enter your full name"
+                    required>
+
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required>
+
+
+                <label for="customerPhone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    name="customerPhone"
+                    placeholder="Enter your phone number"
+                    required>
+
+
+                <label for="selected-plan">What are you interested in?</label>
+
+                <select
+                    id="selected-plan"
+                    name="selectedPlan"
+                    required>
+
+                    <option value="">Select an option</option>
+
+                    <option value="General Enquiry">
+                        General Enquiry
+                    </option>
+
+                    <option value="Menu and Food Orders">
+                        Menu and Food Orders
+                    </option>
+
+                    <option value="Diabetes-Friendly Meal Plan">
+                        Diabetes-Friendly Meal Plan
+                    </option>
+
+                    <option value="Weight-Loss Meal Plan">
+                        Weight-Loss Meal Plan
+                    </option>
+
+                    <option value="Insulin Resistance Meal Plan">
+                        Insulin Resistance Meal Plan
+                    </option>
+
+                    <option value="Balanced Nutrition Meal Plan">
+                        Balanced Nutrition Meal Plan
+                    </option>
+
+                </select>
+
+
+                <label for="customerMessage">Your Message</label>
+
+                <textarea
+                    id="customerMessage"
+                    name="customerMessage"
+                    rows="6"
+                    placeholder="Tell us how we can help..."
+                    required></textarea>
+
+
+                <button type="submit" class="contact-submit">
+                    Send Enquiry
+                </button>
+
+
+                <p class="form-note">
+                    Your information will be used to respond
+                    to your enquiry.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+
+            <a href="index.html">
+                <h2>TEMÍRE HOUSE</h2>
+                <p>NOURISHMENT & LIVING</p>
+            </a>
+
+            <span>A life nourished well.</span>
+
+        </div>
+
+
+        <!-- EXPLORE LINKS -->
+        <div class="footer-links">
+
+            <h3>Explore</h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="menu.html">Our Menu</a>
+
+            <a href="subscriptions.html">Subscriptions</a>
+
+            <a href="story.html">Our Story</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <!-- ORDER LINKS -->
+        <div class="footer-links">
+
+            <h3>Your Orders</h3>
+
+            <a href="basket.html">Shopping Basket</a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+    <div class="footer-bottom">
+
+        <p>&copy; 2026 TEMÍRE HOUSE. All rights reserved.</p>
+
+        <p>Good food. Better living.</p>
+
+    </div>
+
+</footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>

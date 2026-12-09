@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Dashboard | TEMÍRE HOUSE</title>
+
+    <meta name="description" content="Manage your TEMÍRE HOUSE profile, orders, subscriptions and delivery information.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            TEMÍRE HOUSE
+            <span>NOURISHMENT & LIVING</span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="subscriptions.html">Subscriptions</a>
+            <a href="contact.html">Contact</a>
+            <a href="account.html">My Account</a>
+        </nav>
+
+        <a href="basket.html" class="basket-link">Basket</a>
+
+    </header>
+
+
+    <!-- DASHBOARD -->
+
+    <main class="dashboard-section">
+
+        <div class="dashboard-container">
+
+            <!-- WELCOME -->
+
+            <div class="dashboard-welcome">
+
+                <div>
+                    <p class="section-subtitle">CUSTOMER ACCOUNT</p>
+
+                    <h1>Welcome Back!</h1>
+
+                    <p>
+                        Manage your nourishment journey with TEMÍRE HOUSE.
+                    </p>
+                </div>
+
+                <button type="button" id="logoutButton" class="logout-button">
+                    Log Out
+                </button>
+
+            </div>
+
+
+            <!-- DASHBOARD NAVIGATION -->
+
+            <div class="dashboard-layout">
+
+                <aside class="dashboard-sidebar">
+
+                    <h3>My Account</h3>
+
+                    <a href="#profile" class="dashboard-link active">
+                        My Profile
+                    </a>
+
+                    <a href="#orders" class="dashboard-link">
+                        My Orders
+                    </a>
+
+                    <a href="#subscriptions" class="dashboard-link">
+                        My Subscriptions
+                    </a>
+
+                    <a href="#addresses" class="dashboard-link">
+                        Delivery Addresses
+                    </a>
+
+                    <a href="#settings" class="dashboard-link">
+                        Account Settings
+                    </a>
+
+                </aside>
+
+
+                <!-- DASHBOARD CONTENT -->
+
+                <div class="dashboard-content">
+
+
+    <!-- PROFILE -->
+
+         <section id="profile" class="dashboard-card">
+
+                        <div class="dashboard-card-heading">
+
+                            <h2>My Profile</h2>
+
+        <a href="#edit-profile" id="editProfileButton">Edit Details</a>
+
+                        </div>
+
+                        
+        <div class="customer-profile-details">
+
+        <div class="profile-detail">
+        <span>Full Name</span>
+        <strong id="customerFullName">Loading...</strong>
+        </div>
+
+        <div id="profileEditFormContainer" class="profile-edit-form-container" hidden>
+
+         <h3>Edit Your Details</h3>
+
+         <form id="profileEditForm">
+
+        <div class="form-group">
+            <label for="editFullName">Full Name</label>
+            <input
+                type="text"
+                id="editFullName"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="editPhoneNumber">Phone Number</label>
+            <input
+                type="tel"
+                id="editPhoneNumber"
+            >
+        </div>
+
+        <button type="submit" class="account-button">
+            Save Changes
+        </button>
+
+        <button type="button" id="cancelProfileEdit" class="account-button">
+            Cancel
+        </button>
+
+        <p id="profileEditMessage"></p>
+
+        </form>
+
+        </div>
+
+
+         <div class="profile-detail">
+        <span>Email Address</span>
+        <strong id="customerEmail">Loading...</strong>
+         </div>
+
+         <div class="profile-detail">
+        <span>Phone Number</span>
+        <strong id="customerPhone">Loading...</strong>
+        </div>
+
+</div>
+
+
+                    </section>
+
+
+                    <!-- ORDERS -->
+
+                    <section id="orders" class="dashboard-card">
+
+                        <div class="dashboard-card-heading">
+
+                            <h2>My Orders</h2>
+
+                            <a href="menu.html">Explore Menu</a>
+
+                        </div>
+
+                        <p class="dashboard-placeholder">
+                            You haven't placed any orders yet.
+                        </p>
+
+                    </section>
+
+
+                    <!-- SUBSCRIPTIONS -->
+
+                    <section id="subscriptions" class="dashboard-card">
+
+                        <div class="dashboard-card-heading">
+
+                            <h2>My Subscriptions</h2>
+
+                            <a href="subscriptions.html">
+                                Explore Plans
+                            </a>
+
+                        </div>
+
+                        <p class="dashboard-placeholder">
+                            Your active meal subscriptions will appear here.
+                        </p>
+
+                    </section>
+
+
+               
+<!-- DELIVERY ADDRESSES -->
+
+<section id="addresses" class="dashboard-card">
+
+    <div class="dashboard-card-heading">
+
+        <h2>Delivery Addresses</h2>
+
+        <button type="button" id="addAddressButton">
+            + Add Address
+        </button>
+
+    </div>
+
+    <div id="addressFormContainer" hidden>
+
+        <h3 id="addressFormTitle">Add New Address</h3>
+
+        <form id="addressForm">
+
+            <div class="form-group">
+                <label for="addressLabel">Address Label</label>
+                <select id="addressLabel" required>
+                    <option value="">Select address type</option>
+                    <option value="Home">Home</option>
+                    <option value="Work">Work</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="recipientName">Recipient's Name</label>
+                <input type="text" id="recipientName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="addressPhone">Phone Number</label>
+                <input type="tel" id="addressPhone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="streetAddress">Street Address</label>
+                <input type="text" id="streetAddress" required>
+            </div>
+
+            <div class="form-group">
+                <label for="addressCity">City</label>
+                <input type="text" id="addressCity" required>
+            </div>
+
+            <div class="form-group">
+                <label for="addressState">State</label>
+                <input type="text" id="addressState" required>
+            </div>
+
+            <div class="form-group">
+                <label for="additionalInformation">
+                    Additional Delivery Information
+                </label>
+                <textarea
+                    id="additionalInformation"
+                    rows="3"
+                    placeholder="Landmarks, directions or delivery instructions"
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="defaultAddress">
+                    Set as my default delivery address
+                </label>
+            </div>
+
+            <button type="submit" class="account-button">
+                Save Address
+            </button>
+
+            <button type="button" id="cancelAddressButton" class="account-button">
+                Cancel
+            </button>
+
+            <p id="addressFormMessage"></p>
+
+        </form>
+
+    </div>
+
+    <div id="savedAddresses">
+
+        <p class="dashboard-placeholder">
+            Loading your delivery addresses...
+        </p>
+
+    </div>
+
+</section>
+
+
+                    <!-- ACCOUNT SETTINGS -->
+
+                    <section id="settings" class="dashboard-card">
+
+                        <div class="dashboard-card-heading">
+
+                            <h2>Account Settings</h2>
+
+                        </div>
+
+                        <p class="dashboard-placeholder">
+                            Manage your personal details and account preferences.
+                        </p>
+
+                        <a href="account.html" class="settings-link">
+                            Manage Account
+                        </a>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>
+            &copy; 2026 TEMÍRE HOUSE.
+            Nourishment & Living.
+        </p>
+
+    </footer>
+
+
+    
+<script type="module">
+
+    import { createClient } from
+        "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+    const SUPABASE_URL = "https://fcfhigdazaoyopnaoytj.supabase.co";
+
+    const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_za71lpC5IaSSvWu1T1mYZg_shJq6hxW";
+
+    window.supabaseClient = createClient(
+        SUPABASE_URL,
+        SUPABASE_PUBLISHABLE_KEY
+    );
+
+    const script = document.createElement("script");
+
+    script.src = "script.js";
+
+    document.body.appendChild(script);
+
+</script>
+
+
+</body>
+
+</html>
